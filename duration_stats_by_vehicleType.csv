@@ -1,0 +1,3 @@
+vehicleType,sessions,avg_h,median_h,std_h,p75_h,p90_h,pct_long_stay_%
+EV,62068,14.97,1.65,36.36,9.15,54.75,16.58
+ICE,1265007,13.19,1.83,34.47,8.24,42.59,12.85

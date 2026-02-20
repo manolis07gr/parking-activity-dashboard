@@ -1,0 +1,5 @@
+propertyType,sessions,avg_h,median_h,std_h,p75_h,p90_h,pct_long_stay_%
+Airport,923395,23.2,1.31,46.38,27.62,79.72,25.54
+Corporate,568683,5.12,5.05,11.55,8.15,9.17,0.29
+Mixed Use,1200413,5.64,2.27,25.26,6.35,10.1,2.15
+University,303853,5.32,3.12,13.29,6.22,9.51,1.92

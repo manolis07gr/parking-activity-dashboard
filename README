@@ -1,0 +1,5 @@
+1. Run fetch_property_data.py to collect latest historical parking session and append the master_parking_sessions.csv file. Make sure to do a tail -2 on the master file first to see what the latest entry was.
+
+2. Run park_analysis.py to produce all CSV files that will be visualized by the parking dashboard and drive the analytics.
+
+3. Run parking_dashboard.py using streamlit run parking_dashboard.py to launch the dashboard and visualize the parking trends. 
